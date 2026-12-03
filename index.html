@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA VIE POA | Edição Exclusiva Porto Alegre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="edition-tag">A arte de viver o novo em Porto Alegre.</div>
+            <a href="#" class="logo">LA VIE <span>POA PARA TI</span></a>
+            <div class="user-badge">
+                <span class="dot"></span> Onde a cidade acontece, longe do óbvio.
+            </div>
+        </div>
+        <nav class="sub-nav">
+            <div class="container sub-nav-links">
+                <a href="#para-voce">SELEÇÃO PARA VOCÊ</a>
+                <a href="#restaurantes-passeios">RESTAURANTES & PASSEIOS</a>
+                <a href="#novidades">INAUGURAÇÕES & EXCLUSIVOS</a>
+                <a href="#explorar">FILTRAR GUIA</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="eyebrow">LIFESTYLE • GASTRONOMIA • WELLNESS • CULTURA</p>
+                <h1>A Arte de Viver o Novo em <em>Porto Alegre.</em></h1>
+                <p class="subtitle">
+                    Uma curadoria visual de restaurantes autorais, passeios fora do óbvio, clubes de tênis e experiências exclusivas desenhadas para a sua rotina — do Bela Vista aos endereços mais reservados da cidade.
+                </p>
+                <div class="hero-actions">
+                    <a href="#restaurantes-passeios" class="btn-primary">Explorar Restaurantes & Passeios</a>
+                    <a href="#para-voce" class="btn-secondary">Personalizar Interesses</a>
+                </div>
+            </div>
+            <div class="hero-editorial-cover">
+                <div class="cover-image-wrapper">
+                    <img src="img/capa.jpg" alt="Jantar sofisticado e coquetelaria em Porto Alegre">
+                    <div class="cover-caption">
+                        <span class="badge-rose">CAPA DA SEMANA</span>
+                        <h3>Roteiros para sair da rotina com as amigas</h3>
+                        <p>Do brunch arborizado no Bela Vista aos rooftops secretos do 4º Distrito.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="para-voce" class="section-personalized">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">PERSONALIZAÇÃO EM TEMPO REAL</span>
+                <h2>Sugestões Escolhidas <em>para Você</em></h2>
+                <p>Ative ou desative seus interesses abaixo para adaptar imediatamente a primeira vitrine da sua edição.</p>
+            </div>
+
+            <div class="interests-wrapper">
+                <p class="filter-label">SEUS INTERESSES ATIVOS (CLIQUE PARA PERSONALIZAR):</p>
+                <div class="interest-pills" id="interestPills">
+                    <button class="pill active" data-interest="gastronomia">✦ Alta Gastronomia & Cafés</button>
+                    <button class="pill active" data-interest="cultura">✦ Passeios & Arte</button>
+                    <button class="pill active" data-interest="beleza">✦ Beleza, Skincare & Spa</button>
+                    <button class="pill" data-interest="esportes">✦ Tênis, Pilates & Wellness</button>
+                    <button class="pill" data-interest="festas">✦ Festas, Drinks & Rooftops</button>
+                    <button class="pill" data-interest="compras">✦ Moda, Joias & Perfumaria</button>
+                </div>
+            </div>
+
+            <div class="cards-grid" id="personalizedGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="restaurantes-passeios" class="section-showcase">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">DOSSIER GASTRONÔMICO & ROTEIROS</span>
+                <h2>Restaurantes & Passeios <em>Imperdíveis</em></h2>
+                <p>Uma seleção pronta com endereços reais, valores e formas de reserva para você escolher onde ir hoje mesmo, sem precisar pesquisar.</p>
+            </div>
+
+            <div class="editorial-split-header">
+                <h3>✦ Alta Gastronomia & Cafeterias Conceito</h3>
+                <span>Mesa reservada nos melhores endereços de POA</span>
+            </div>
+            <div class="cards-grid" id="restaurantsShowcaseGrid">
+            </div>
+
+            <div class="editorial-split-header" style="margin-top: 64px;">
+                <h3>✦ Passeios Diferenciados, Cultura & Bem-Estar</h3>
+                <span>Programas fora do óbvio para o fim de semana</span>
+            </div>
+            <div class="cards-grid" id="outingsShowcaseGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="novidades" class="section-novidades">
+        <div class="container">
+            <div class="section-header light">
+                <span class="eyebrow-rose">RADAR EXCLUSIVO • NOVIDADES</span>
+                <h2>Inaugurações & <em>Experiências Diferenciadas</em></h2>
+                <p>O que há de mais novo e comentado em Porto Alegre para surpreender suas amigas.</p>
+            </div>
+
+            <div class="novidades-grid" id="novidadesGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="explorar" class="section-explore">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">ÍNDICE COMPLETO DA EDIÇÃO</span>
+                <h2>Todas as Experiências <em>em Porto Alegre</em></h2>
+                <p>Navegue por toda a nossa curadoria abaixo ou utilize os filtros caso queira refinar por bairro, preço ou data.</p>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="filterCategory">Categoria</label>
+                    <select id="filterCategory">
+                        <option value="todos">Todas as Categorias</option>
+                        <option value="gastronomia">Restaurantes & Cafeterias</option>
+                        <option value="cultura">Passeios & Exposições</option>
+                        <option value="festas">Festas, Bares & Eventos</option>
+                        <option value="esportes">Esportes, Tênis & Clubes</option>
+                        <option value="beleza">Beleza, Spa & Bem-estar</option>
+                        <option value="compras">Compras & Luxo</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterNeighborhood">Localização (Bairro)</label>
+                    <select id="filterNeighborhood">
+                        <option value="todos">Toda Porto Alegre</option>
+                        <option value="Bela Vista">Bela Vista</option>
+                        <option value="Moinhos de Vento">Moinhos de Vento</option>
+                        <option value="Mont'Serrat">Mont'Serrat</option>
+                        <option value="Boa Vista">Boa Vista / Iguatemi</option>
+                        <option value="4º Distrito">4º Distrito</option>
+                        <option value="Centro Histórico">Centro Histórico / Orla</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterPrice">Faixa de Valor</label>
+                    <select id="filterPrice">
+                        <option value="todos">Qualquer Valor</option>
+                        <option value="$">$ (Até R$ 100)</option> <option value="$$">$$ (R$ 100 - R$ 250)</option> <option value="$$$">$$$ (Acima de R$ 250)</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterDate">Quando Ir</label>
+                    <select id="filterDate">
+                        <option value="todos">Qualquer Dia</option>
+                        <option value="semana">Entre Aulas (Seg a Sex)</option>
+                        <option value="fim-de-semana">Fim de Semana</option>
+                        <option value="evento-especial">Datas Especiais / Eventos</option>
+                    </select>
+                </div>
+
+                <button id="resetFilters" class="btn-reset">Mostrar Todos</button>
+            </div>
+
+            <div class="results-meta">
+                <span id="resultsCount">Exibindo todas as 12 experiências selecionadas</span>
+            </div>
+            <div class="cards-grid" id="exploreGrid">
+            </div>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="detailModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <a href="#" class="logo">LA VIE <span>POA PARA TI</span></a>
+                <p>Guia de estilo de vida, gastronomia e experiências exclusivas.</p>
+            </div>
+            <p class="copyright">LA VIE POA PARA TI • BY ANA LAURA E LUIZA PEDROSO</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
